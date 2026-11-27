@@ -10,7 +10,7 @@
    ===================================================================== */
 
 const LINKS = {
-    "kaif-food.ru":  ["https://t.me/kaif_food_bot", "https://t.me/kaif_food_menu", "https://t.me/kaif_food_help"],
+    "kaifaclub.online":  ["https://t.me/kaif_food_bot", "https://t.me/kaif_food_menu", "https://t.me/kaif_food_help"],
     "city2-food.ru":  ["https://t.me/city2_bot",      "https://t.me/city2_menu",      "https://t.me/city2_help"],
     "city3-food.ru":  ["https://t.me/city3_bot",      "https://t.me/city3_menu",      "https://t.me/city3_help"],
 
@@ -21,7 +21,7 @@ const LINKS = {
 /* Название, которое показывается на сайте для каждого домена
    (если домена нет в списке — берётся "default"). */
 const NAMES = {
-    "kaif-food.ru": "Kaif Food",
+    "kaifaclub.online": "Kaif Food",
     "city2-food.ru": "Город-2 Фуд",
     "city3-food.ru": "Город-3 Фуд",
 
