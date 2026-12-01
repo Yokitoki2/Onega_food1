@@ -10,7 +10,7 @@
    ===================================================================== */
 
 const LINKS = {
-    "kaifaclub.online":    ["https://t.me/kaif_food_bot", "https://kaifmenu.online/", "https://t.me/kaif_food_help"],
+    "kaifaclub.online":    ["https://t.me/kaifffassbot", "https://kaifmenu.online/", "https://t.me/kaif_food_help"],
 
     // Ссылки по умолчанию (если домена нет в списке)
     "default":             ["https://t.me/kaif_food_bot", "https://t.me/kaif_food_menu", "https://t.me/kaif_food_help"]
@@ -18,13 +18,13 @@ const LINKS = {
 
 /* Название, которое показывается на сайте для каждого домена */
 const NAMES = {
-    "kaifaclub.online":    "Kaif Food",
-    "kaifalab.online":     "Kaif Food",
-    "kaifalife.online":    "Kaif Food",
-    "kaifamarket.online":  "Kaif Food",
-    "kaifaplace.online":   "Kaif Food",
-    "kaifashop.online":    "Kaif Food",
-    "kayfamix.online":     "Kaif Food",
+    "kaifaclub.online":    "KAIFAMIX",
+    "kaifalab.online":     "KAIFAMIX",
+    "kaifalife.online":    "KAIFAMIX",
+    "kaifamarket.online":  "KAIFAMIX",
+    "kaifaplace.online":   "KAIFAMIX",
+    "kaifashop.online":    "KAIFAMIX",
+    "kayfamix.online":     "KAIFAMIX",
 
-    "default":             "Kaif Food"
+    "default":             "KAIFAMIX"
 };
